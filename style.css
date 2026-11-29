@@ -1,0 +1,40 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: var(--font-body)
+}
+
+body {
+background-color: var(--navy-bg);
+  background-image:
+    linear-gradient(rgba(197, 160, 89, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(40, 14, 124, 0.034) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+a {
+    color: inherit
+    text-decoration: none;
+    transition: color 0.2 ease, background color 0.2 ease, border-color 0.2 ease;
+}
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ivory);
+  background-color: var(--navy-bg);
+}
+ img {
+    display: block;
+    max width: 100%
+ }
+ html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ivory);
+  background-color: var(--navy-bg);
+}
